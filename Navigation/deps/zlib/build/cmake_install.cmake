@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/jonas/Code2/C++/my_cplusplus/Navigation/Pathing/deps/zlib
+# Install script for directory: C:/Users/jonas/dev/cpp/my_cplusplus/Navigation/Pathing/deps/zlib
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,5 +40,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "C:/Users/jonas/Code2/C++/my_cplusplus/Navigation/Pathing/deps/zlib/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "C:/Users/jonas/dev/cpp/my_cplusplus/Navigation/Pathing/deps/zlib/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
